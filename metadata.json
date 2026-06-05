@@ -1,0 +1,6 @@
+{
+  "name": "AtendeFlow WhatsApp CRM",
+  "description": "Plataforma SaaS moderna para atendimento via WhatsApp, CRM e Chatbot com IA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
